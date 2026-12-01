@@ -539,6 +539,8 @@ Potential future development includes:
 
 **Zaid Shadfan**
 
+**Abdullah ALdairyah**
+
 Artificial Intelligence Students
 Al-Zaytoonah University of Jordan
 
