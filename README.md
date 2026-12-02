@@ -541,6 +541,9 @@ Potential future development includes:
 
 **Abdullah ALdairyah**
 
+**Yazeed Abdelhafez**
+
+
 Artificial Intelligence Students
 Al-Zaytoonah University of Jordan
 
